@@ -59,18 +59,3 @@ erDiagram
         int Project_ID PK, FK
         int Category_ID PK, FK
     }
-
-    CENTER ||--o{ USERS : belongs_to
-    CENTER ||--o{ PROJECT : creates
-    COMPANY ||--o{ PROJECT : creates
-
-    USERS ||--o{ MESSAGE : sends
-    USERS ||--o{ MESSAGE : receives
-
-    USERS ||--o{ FAVORITE : marks
-    PROJECT ||--o{ FAVORITE : is_marked
-
-    PROJECT ||--o{ PROJECT_CATEGORY : has
-    CATEGORY ||--o{ PROJECT_CATEGORY : assigned
-
-    CATEGORY ||--o{ CATEGORY : parent_of
