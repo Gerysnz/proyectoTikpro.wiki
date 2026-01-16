@@ -162,3 +162,4 @@ Tabla intermedia para la relación muchos a muchos entre proyectos y categorías
 * project N ── N categories (mediante project_category)
 
 * categories 1 ── N categories (jerarquía)
+<img width="1160" height="747" alt="image" src="https://github.com/user-attachments/assets/625c7a84-4262-46ec-abe0-ba3f8e150193" />
